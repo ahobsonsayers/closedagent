@@ -1,6 +1,6 @@
 FROM arranhs/closedagent:latest
 
-ARG OPENCODE_VERSION=2.4.6
+ARG OPENCODE_VERSION=2.5.0
 
 # Install opencode
 RUN npm install --global @opencode/cli@$OPENCODE_VERSION
