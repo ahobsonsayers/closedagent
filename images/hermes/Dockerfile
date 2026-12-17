@@ -1,4 +1,4 @@
-ARG HERMES_VERSION=v1.0.4
+ARG HERMES_VERSION=v1.0.6
 
 FROM node:alpine AS frontend-builder
 
